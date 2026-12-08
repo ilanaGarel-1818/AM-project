@@ -1,0 +1,7 @@
+"step","variable","explained","pca_same_k","block","univariate_AUC"
+1,"concave_points_mean",0.4207,0.4577,"mean",0.96
+2,"fractal_dimension_mean",0.5771,0.6463,"mean",0.5232
+3,"texture_se",0.66,0.748,"se",0.5386
+4,"texture_worst",0.7216,0.8102,"worst",0.7718
+5,"symmetry_worst",0.7686,0.8624,"worst",0.7095
+6,"area_se",0.814,0.9025,"se",0.9294

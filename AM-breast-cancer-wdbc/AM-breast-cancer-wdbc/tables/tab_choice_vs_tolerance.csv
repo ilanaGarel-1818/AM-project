@@ -1,0 +1,5 @@
+"tolerance","A_set","A_method","A_AUC","B_set","B_method","B_AUC"
+"1 sd","full_yj","lda",0.9898,"pca6","lda",0.9926
+"0.002","full_yj","lda",0.9898,"pca6","lda",0.9926
+"0.005","full_yj","lda",0.9898,"pca6","lda",0.9926
+"0.01","full_yj","lda",0.9898,"pca3","lda",0.9832

@@ -1,0 +1,7 @@
+"PC","variance_pct","top_correlated","AUC"
+1,45.7676,"concave_points_mean (+0.96); concavity_mean (+0.95); concave_points_worst (+0.93); compactness_mean (+0.88); concavity_worst (+0.87); perimeter_worst (+0.85)",0.9685
+2,18.8657,"fractal_dimension_mean (+0.88); fractal_dimension_se (+0.68); fractal_dimension_worst (+0.64); smoothness_se (+0.60); area_mean (-0.57); radius_mean (-0.57)",0.6167
+3,10.1715,"texture_se (+0.80); radius_se (+0.55); perimeter_se (+0.52); smoothness_se (+0.51); texture_mean (+0.47); symmetry_se (+0.45)",0.4882
+4,6.2115,"texture_worst (+0.85); texture_mean (+0.73); texture_se (+0.32); fractal_dimension_worst (+0.25); radius_se (-0.25); symmetry_se (-0.22)",0.5726
+5,5.226,"symmetry_worst (+0.55); symmetry_mean (+0.50); concavity_se (-0.43); smoothness_worst (+0.39); compactness_se (-0.36); smoothness_mean (+0.36)",0.6191
+6,4.0089,"symmetry_se (+0.49); smoothness_worst (-0.48); symmetry_worst (+0.48); smoothness_mean (-0.42); symmetry_mean (+0.33); smoothness_se (-0.32)",0.5592

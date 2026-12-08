@@ -1,0 +1,7 @@
+"set","status","Freq"
+"test","misclassified",5
+"test","regular",165
+"training","correct but atypical for its class",1
+"training","misclassified",10
+"training","misclassified and far from own class",1
+"training","regular",387

@@ -1,0 +1,13 @@
+"set","patient_id","diagnosis","predicted","P_M","PAC","farness","status","flag_review_R13"
+"training (in-sample)",892189,"M","B",0.0072,0.9929,0.9565,"misclassified",TRUE
+"training (in-sample)",868202,"M","B",0.0597,0.9406,0.8321,"misclassified",FALSE
+"training (in-sample)",855133,"M","B",0.1111,0.8893,0.9872,"misclassified",TRUE
+"training (in-sample)",859983,"M","B",0.1419,0.8585,0.833,"misclassified",FALSE
+"training (in-sample)",889403,"M","B",0.16,0.8404,0.8983,"misclassified",FALSE
+"training (in-sample)",879523,"M","B",0.3002,0.6999,0.7247,"misclassified",FALSE
+"training (in-sample)",913535,"M","B",0.3908,0.6091,0.9805,"misclassified",TRUE
+"training (in-sample)",877159,"M","B",0.3931,0.6069,0.9476,"misclassified",TRUE
+"training (in-sample)",921386,"B","M",0.5939,0.5945,0.6912,"misclassified",FALSE
+"training (in-sample)",881094802,"M","B",0.411,0.5889,0.9945,"misclassified and far from own class",FALSE
+"training (in-sample)",846381,"M","B",0.4621,0.5377,0.7245,"misclassified",FALSE
+"training (in-sample)",84348301,"M","M",0.9971,0.0029,0.9906,"correct but atypical for its class",TRUE

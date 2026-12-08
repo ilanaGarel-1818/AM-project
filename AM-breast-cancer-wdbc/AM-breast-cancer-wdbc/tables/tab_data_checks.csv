@@ -1,0 +1,10 @@
+"check","value"
+"Tumours (rows)",569
+"Variables",30
+"Malignant",212
+"Benign",357
+"Missing values",0
+"Duplicated patient ids",0
+"Duplicated rows (variables)",0
+"Variables with zeros",6
+"Rows with at least one zero",13

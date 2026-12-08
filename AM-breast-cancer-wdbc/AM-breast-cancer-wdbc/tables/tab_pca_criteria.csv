@@ -1,0 +1,5 @@
+"criterion","k","cum_variance"
+"Elbow of the scree plot",3,0.748
+"80% of total variance",4,0.8102
+"Eigenvalue above the mean (= 1)",6,0.9025
+"90% of total variance",6,0.9025

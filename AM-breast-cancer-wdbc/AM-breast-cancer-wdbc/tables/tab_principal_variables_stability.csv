@@ -1,0 +1,9 @@
+"variable","folds_selected","pct_folds"
+"concave_points_mean",50,100
+"fractal_dimension_mean",50,100
+"texture_se",50,100
+"texture_worst",50,100
+"symmetry_worst",47,94
+"area_se",36,72
+"compactness_se",15,30
+"concavity_se",2,4

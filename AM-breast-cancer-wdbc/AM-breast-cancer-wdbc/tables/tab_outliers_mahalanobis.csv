@@ -1,0 +1,5 @@
+"variables","diagnosis","n","expected_if_normal","flagged_classical","flagged_robust","flagged_by_both","robust_only"
+"24 core","M",149,3.725,10,29,10,19
+"24 core","B",250,6.25,25,56,25,31
+"8 core mean","M",149,3.725,8,16,8,8
+"8 core mean","B",250,6.25,17,23,17,6

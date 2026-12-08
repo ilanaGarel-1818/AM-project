@@ -1,0 +1,16 @@
+"check","value"
+"share of standardised values below 0",0.499
+"min lambda without standardisation",-279.697
+"max lambda without standardisation",0.43
+"concavity_mean: value of the zeros",-1.792
+"concave_points_mean: value of the zeros",-1.974
+"concavity_se: value of the zeros",-2.058
+"concave_points_se: value of the zeros",-3.324
+"concavity_worst: value of the zeros",-1.835
+"concave_points_worst: value of the zeros",-2.139
+"concavity_mean: smallest non-zero value",-1.766
+"concave_points_mean: smallest non-zero value",-1.807
+"concavity_se: smallest non-zero value",-1.986
+"concave_points_se: smallest non-zero value",-2.432
+"concavity_worst: smallest non-zero value",-1.816
+"concave_points_worst: smallest non-zero value",-1.933

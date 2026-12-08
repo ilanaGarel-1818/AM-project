@@ -1,0 +1,5 @@
+"type","M","B","k"
+"bad leverage",3,5,4
+"good leverage",4,3,4
+"orthogonal outlier",11,25,4
+"regular",131,217,4

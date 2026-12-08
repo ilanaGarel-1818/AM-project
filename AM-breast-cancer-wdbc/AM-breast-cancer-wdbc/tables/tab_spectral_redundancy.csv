@@ -1,0 +1,3 @@
+"variables","p","largest_eigenvalue","smallest_eigenvalue","condition_number","log10_det_R","eigenvalues_below_0.01"
+"all 30",30,13.282648,0.00013,319.075943,-30.786818,5
+"24 (no perimeter, area)",24,10.211314,0.007927,35.891015,-17.233589,1

@@ -1,0 +1,5 @@
+"scale","diagnosis","r_qq","above_975","n","expected_above_975"
+"Original","M",0.8993,14,149,3.725
+"Original","B",0.8117,22,250,6.25
+"Yeo-Johnson","M",0.8834,10,149,3.725
+"Yeo-Johnson","B",0.9523,25,250,6.25
